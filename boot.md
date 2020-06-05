@@ -84,7 +84,7 @@ In `boot-132/i386/lib/libsaio/sys.c`, comment the following line:
     for ( bvr = chain; bvr; bvr = bvr-&gt;next ) 
     { 
         if ( bvr-&gt;flags & kBVFlagNativeBoot ) bvr1 = bvr; 
-        <span style="font-weight:bold">// if ( bvr-&gt;flags & kBVFlagPrimary )    bvr2 = bvr; 
+        // if ( bvr-&gt;flags & kBVFlagPrimary ) bvr2 = bvr; 
     }
 ```
 
