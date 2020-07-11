@@ -56,7 +56,7 @@ Ensure that the following options are present.
 **<span style="text-decoration:underline">Blocker:</span> no kext available which will match the e1000 device in VMware**
 ### QEMU settings
 Through the *QEMU user mode network stack*, it is possible to have a weird but functional network (rtl8139 tested).
-For more information, refer to the [QEMU](qemu.html) page.
+For more information, refer to the [QEMU](https://github.com/PureDarwin/PureDarwin/wiki/QEMU) page.
 A quick overview:
 -   <span style="font-family:arial,sans-serif">DHCP client (KernelEventMonitor) and server (QEMU virtual DHCP server) functionality.</span>
 -   <span style="font-family:arial,sans-serif">Guest IP address starts from 10.0.2.15.</span>
