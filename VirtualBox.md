@@ -115,7 +115,7 @@ Screenshots of VirtualBox 4 settings
 
 PureDarwin: Ubuntu + VirtualBox4
 
-[![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/VBox4_ubuntu_2011Jan14_v2.png)](virtualbox/VBox4_ubuntu_2011Jan14_v2.png%3Fattredirects=0)
+![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/VBox4_ubuntu_2011Jan14_v2.png)
 
 
 PureDarwin: Windows + VirtualBox4
