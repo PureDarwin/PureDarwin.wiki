@@ -11,17 +11,18 @@ Don't know where to start? 
 <div class="sites-embed-content sites-embed-type-toc">
 <div class="goog-toc sites-embed-toc-maxdepth-6">
 Contents
-1.  [**1** Feedback](todo.html#TOC-Feedback)
-    1.  [**1.1** Catalogue compatible hardware](todo.html#TOC-Catalogue-compatible-hardware)
-    2.  [**1.2** Test other applications](todo.html#TOC-Test-other-applications)
-    3.  [**1.3** Complaints](todo.html#TOC-Complaints)
-    4.  [**1.4** Legal aspects](todo.html#TOC-Legal-aspects)
-2.  [**2** Packages and binary roots](todo.html#TOC-Packages-and-binary-roots)
-    1.  [**2.1** Test available packages](todo.html#TOC-Test-available-packages)
-    2.  [**2.2** Build missing packages](todo.html#TOC-Build-missing-packages)
-3.  [**3** Device drivers ](todo.html#TOC-Device-drivers-)
-    1.  [**3.1** Locate and list available device drivers](todo.html#TOC-Locate-and-list-available-device-drivers)
-    2.  [**3.2** Write device drivers](todo.html#TOC-Write-device-drivers)
+
+1.  [**1** Feedback](wiki/TODO#feedback)
+     1.  [**1.1** Catalogue compatible hardware](wiki/TODO#catalogue-compatible-hardware)
+     2.  [**1.2** Test other applications](wiki/TODO#test-other-applications)
+     3.  [**1.3** Complaints](wiki/TODO#complaints)
+     4.  [**1.4** Legal aspects](wiki/TODO#legal-aspects)
+2.  [**2** Packages and binary roots](wiki/TODO#packages-and-binary-roots)
+     1.  [**2.1** Test available packages](wiki/TODO#test-available-packages)
+     2.  [**2.2** Build missing packages](wiki/TODO#build-missing-packages)
+3.  [**3** Device drivers ](wiki/TODO#device-drivers)
+     1.  [**3.1** Locate and list available device drivers](wiki/TODO#locate-and-list-available-device-drivers)
+     2.  [**3.2** Write device drivers](wiki/TODO#write-device-drivers)
 
 Feedback
 --------
@@ -29,7 +30,7 @@ Feedback is "crucial", whatever the form it takes, from the container to the con
 ### Catalogue compatible hardware
 If you've got PureDarwin to run somewhere - either in a VM we don't know about, or on a real piece of hardware - then please let us know so that we can add it to our compatible hardware page.
 ### Test other applications
-With the X window system up and running, PureDarwin becomes a very compatible BSD clone, meaning that it should run any of the wide range of software available for that platform. As an example, most of the [pure](developers/macports/purity.html) binaries compiled through [the MacPorts project](developers/macports.1.html) can easily be copied and used into a PureDarwin release. Let us know what you got running.
+With the X window system up and running, PureDarwin becomes a very compatible BSD clone, meaning that it should run any of the wide range of software available for that platform. As an example, most of the [pure](https://github.com/PureDarwin/PureDarwin/wiki/Purity) binaries compiled through [the MacPorts project](https://github.com/PureDarwin/PureDarwin/wiki/Using_MacPorts) can easily be copied and used into a PureDarwin release. Let us know what you got running.
 ### Complaints
 Truly much appreciated if the critics are a bit (not literally) "constructive".
 ### Legal aspects
@@ -44,17 +45,20 @@ We know this method is empiric but we simply need to know what works, and (more 
 
 A particular interest at the moment is per example the high level web application stack: Apache, MySQL, and PHP (or lighttpd, rrdtool and postgresql, etc..). That also could be the other scripting languages as Python, Perl, Ruby... or also some more low level behavior via the use of DTrace per example.
 We haven't had a chance to put them through their paces yet, so maybe you could try them and let us know.
+
 ### Build missing packages
+
 Not every Darwin project is available as a pre-built binary root. There's a list of these 'missing' packages (about 80 in all) in the git repository (under [projects/PureDarwinPackageDatabase/PackageLists](https://github.com/PureDarwin/PureDarwin/tree/master/projects/PureDarwinPackageDatabase/PackageLists/) in the file [missing.txt](https://github.com/PureDarwin/PureDarwin/tree/master/projects/PureDarwinPackageDatabase/PackageLists/missing.txt)). Some of these are known not to build.
 Others are untested. If you succeed in building them, let us know so we can host a copy of the binary root for others and make them available for testing.
-Device drivers<span style="font-size:13px;font-weight:normal"> </span>
------------------------------------------------------------------------
+
+## Device drivers
+
 ### Locate and list available device drivers
 Like all operating systems, Darwin will live or die by its hardware support.
 There are a great many IOKit device drivers created by Apple and 3rd parties available.
 We first need to collect a list together, so that they can be tested and then bundled with future versions of PureDarwin. 
 
-<span style="text-decoration:underline">Notes:</span> See the [Network](developers/network.html#TOC-Availability-and-investigation) page, the [KEXTs](developers/kexts.html) page, the [Graphics](developers/graphics.html) page, the [Binary drivers](legal/binarydrivers.html) page, the [ZFS](curious/zfs.html) page, etc...
+<span style="text-decoration:underline">Notes:</span> See the [Network](https://github.com/PureDarwin/PureDarwin/wiki/Network) page, the [KEXTs](https://github.com/PureDarwin/PureDarwin/wiki/kexts) page, the [Graphics](https://github.com/PureDarwin/PureDarwin/wiki/Graphics) page, the [Binary drivers](https://github.com/PureDarwin/PureDarwin/wiki/BinaryDrivers) page, the [ZFS](https://github.com/PureDarwin/PureDarwin/wiki/ZFS) page, etc...
 ### Write device drivers
 This is a crucial mission.
 In case the previous item wasn't enough for you! Even pulling together all of the 3rd party drivers available, there will still be plenty of unsupported hardware. And we also have the problem of device drivers which are available in OS X but which haven't been made available for free redistribution in any form by Apple (e.g., the e1000 support via *AppleIntel82454XEthernet* driver springs instantly to mind).
