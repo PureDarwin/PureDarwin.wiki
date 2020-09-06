@@ -18,6 +18,7 @@ Contents
 7.  [**7** Screenshots of VirtualBox 4 settings](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-VirtualBox-4-settings)
 8.  [**8** See also](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#See-also)
 
+
 Status
 ------
 2011 Jan 14 news: 
@@ -33,6 +34,7 @@ PureDarwin Nano runs in VirtualBox 3 
 <!-- -->
 -   on Windows XP 32 bits
 <span style="font-family:sans-serif;line-height:20px"><span style="font-family:Arial,Verdana,sans-serif;line-height:normal"></span></span>
+
 PureDarwin Nano
 ---------------
 <span style="font-family:sans-serif;line-height:20px">Virtual Box 4 is able to run [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/PureDarwin-Nano)</span>
@@ -59,6 +61,7 @@ MacOS
 -   VirtualBox 3.2.12 r68302 on Snow Leopard 10.6.6, x86_64 kernel
 Windows
 -   VirtualBox 3.0.6 on Windows XP 32 bits
+
 PureDarwin Xmas
 ---------------
 
