@@ -1,10 +1,10 @@
 Xfce
 ====
-
-<div style="display:inline;float:right;margin-top:5px;margin-right:10px;margin-bottom:5px;margin-left:10px">
-[![](../_/rsrc/1264335424967/users/xfce/600px-xfce_logo.png%3Fheight=100&width=100)](xfce/600px-xfce_logo.png%3Fattredirects=0)
 "Xfce is a lightweight desktop environment for various *NIX systems. Designed for productivity, it loads and executes applications fast, while conserving system resources." - Olivier Fourdan, creator of Xfce 
 
+<div style="display:inline;float:right;margin-top:5px;margin-right:10px;margin-bottom:5px;margin-left:10px"><a href="https://raw.github.com/wiki/PureDarwin/PureDarwin/images/600px-xfce_logo.png?attredirects=0" imageanchor="1"><img border="0" height="100" src="https://raw.github.com/wiki/PureDarwin/PureDarwin/images/600px-xfce_logo.png?height=100&amp;width=100" width="100"></a></div>
+
+<img border="0" height="300" src="https://raw.github.com/wiki/PureDarwin/PureDarwin/images/pd201001.jpg?height=300&amp;width=400" width="400">
 
 [![](../_/rsrc/1264331892311/screenshots/pd201001.jpg%3Fheight=300&width=400)](../screenshots/pd201001.jpg%3Fattredirects=0)
 
@@ -12,20 +12,20 @@ The screenshot above shows Xfce compiled on a PureDarwin 9 system from MacPorts,
 
 Xfce can be launched so that it can be accessed by VNC clients.
 
-<span style="font-size:small">Note: currently this appears to work only as the root user, needs to be investigated.</span>
-<span style="font-size:small">
- </span>
+`Note: currently this appears to work only as the root user, needs to be investigated.`
 
-<span style="font-size:small">sudo Xvnc :0 -desktop X  -alwaysshared -httpd /opt/local/share/vnc/classes  </span>
-<span style="font-size:small">    -geometry 800x600 -depth 24 -rfbwait 120000 </span>
-<span style="font-size:small">    -rfbauth /var/root/.vnc/passwd -rfbport 5900 &</span>
-<span style="font-size:small">xsetroot -gray</span>
-<span style="font-size:small">export DISPLAY=:0</span>
-<span style="font-size:small">sleep 1</span>
-<span style="font-size:small">sudo launchctl load -w /Library/LaunchAgents/org.freedesktop.dbus-session.plist </span>
-<span style="font-size:small">xfce4-session &</span>
+```bash
+sudo Xvnc :0 -desktop X  -alwaysshared -httpd /opt/local/share/vnc/classes  
+    -geometry 800x600 -depth 24 -rfbwait 120000 
+    -rfbauth /var/root/.vnc/passwd -rfbport 5900 &
+xsetroot -gray
+export DISPLAY=:0
+sleep 1
+sudo launchctl load -w /Library/LaunchAgents/org.freedesktop.dbus-session.plist
+xfce4-session &
+```
 
 To be continued.
 ### Credits
-Thanks Anders F BjÃ¶rklund for his continuing support and bugfixes of Xfce in MacPorts.
+Thanks Anders F Björklund for his continuing support and bugfixes of Xfce in MacPorts.
 
