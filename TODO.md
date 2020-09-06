@@ -12,17 +12,17 @@ Don't know where to start? 
 <div class="goog-toc sites-embed-toc-maxdepth-6">
 Contents
 
-1.  [**1** Feedback](wiki/TODO#feedback)
-     1.  [**1.1** Catalogue compatible hardware](wiki/TODO#catalogue-compatible-hardware)
-     2.  [**1.2** Test other applications](wiki/TODO#test-other-applications)
-     3.  [**1.3** Complaints](wiki/TODO#complaints)
-     4.  [**1.4** Legal aspects](wiki/TODO#legal-aspects)
-2.  [**2** Packages and binary roots](wiki/TODO#packages-and-binary-roots)
-     1.  [**2.1** Test available packages](wiki/TODO#test-available-packages)
-     2.  [**2.2** Build missing packages](wiki/TODO#build-missing-packages)
-3.  [**3** Device drivers ](wiki/TODO#device-drivers)
-     1.  [**3.1** Locate and list available device drivers](wiki/TODO#locate-and-list-available-device-drivers)
-     2.  [**3.2** Write device drivers](wiki/TODO#write-device-drivers)
+1.  [**1** Feedback](https://github.com/PureDarwin/PureDarwin/wiki/TODO#feedback)
+     1.  [**1.1** Catalogue compatible hardware](https://github.com/PureDarwin/PureDarwin/wiki/TODO#catalogue-compatible-hardware)
+     2.  [**1.2** Test other applications](https://github.com/PureDarwin/PureDarwin/wiki/TODO#test-other-applications)
+     3.  [**1.3** Complaints](https://github.com/PureDarwin/PureDarwin/wiki/TODO#complaints)
+     4.  [**1.4** Legal aspects](https://github.com/PureDarwin/PureDarwin/wiki/TODO#legal-aspects)
+2.  [**2** Packages and binary roots](https://github.com/PureDarwin/PureDarwin/wiki/TODO#packages-and-binary-roots)
+     1.  [**2.1** Test available packages](https://github.com/PureDarwin/PureDarwin/wiki/TODO#test-available-packages)
+     2.  [**2.2** Build missing packages](https://github.com/PureDarwin/PureDarwin/wiki/TODO#build-missing-packages)
+3.  [**3** Device drivers ](https://github.com/PureDarwin/PureDarwin/wiki/TODO#device-drivers)
+     1.  [**3.1** Locate and list available device drivers](https://github.com/PureDarwin/PureDarwin/wiki/TODO#locate-and-list-available-device-drivers)
+     2.  [**3.2** Write device drivers](https://github.com/PureDarwin/PureDarwin/wiki/TODO#write-device-drivers)
 
 Feedback
 --------
