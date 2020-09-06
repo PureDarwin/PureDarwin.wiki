@@ -86,8 +86,7 @@ Screenshots of PureDarwin Xmas
 <span style="font-weight:normal"><span style="font-family:sans-serif;font-size:13px;line-height:20px">Ubuntu + Virtual Box 4</span></span>
 ------------------------------------------------------------------------------------------------------------------------------------------
 <span style="font-weight:normal;font-size:medium"></span>
-[![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/PD_Xmas_2_VBox4_ubuntu_2011Jan14.png)]
-(virtualbox/PD_Xmas_2_VBox4_ubuntu_2011Jan14.png%3Fattredirects=0)
+![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/PD_Xmas_2_VBox4_ubuntu_2011Jan14.png)
 
 <span style="font-weight:normal;font-size:medium">
 </span>
