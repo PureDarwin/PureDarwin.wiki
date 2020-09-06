@@ -12,9 +12,9 @@ Contents
 2.  [**2** PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Nano)
 3.  [**3** PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Xmas)
 4.  [**4** Screenshots of PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-Xmas)
-5.  [**5** Ubuntu + Virtual Box 4](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Ubuntu-Virtual-Box-4)
+5.  [**5** Ubuntu + Virtual Box 4](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#ubuntu--virtual-box-4)
 6.  [**6** Screenshots of PureDarwin nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-nano)
-    1.  [**6.1** Using boot.efi in VirtualBox](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Using-boot.efi-in-VirtualBox)
+    1.  [**6.1** Using boot.efi in VirtualBox](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#using-bootefi-in-virtualbox)
 7.  [**7** Screenshots of VirtualBox 4 settings](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-VirtualBox-4-settings)
 8.  [**8** See also](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#See-also)
 
