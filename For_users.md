@@ -3,7 +3,7 @@ For users
 
 ### Installation ISOs ###
 
-* **Darwin 10**     
+* **Darwin 10**
 For versions up to Darwin10 (e.g.: the one included in Snow Leopard), the PureDarwin project is working on build it.
 
 * **Darwin 9**
