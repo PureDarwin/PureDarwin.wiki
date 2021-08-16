@@ -43,7 +43,7 @@ Have a look at
 (to be determined)
 -   A Mac with the latest Xcode installed (whether it needs to be an Intel Mac and whether it needs to be (Snow) Leopard is still to be determined).  
     (Some projects require Xcode and hence a Mac OS X system to build: those do not use a makefile, but instead a .pbproj or .xcode project file.  
-    **It is unclear** at this time whether the requirement for a Mac with Xcode could also be satisfied using just Darwin and the [Xcode sources](http://lists.apple.com/archives/Darwin-dev/2008/Mar/msg00080.html).
+    **It is unclear** at this time whether the requirement for a Mac with Xcode could also be satisfied using just Darwin and the [Xcode sources](http://lists.apple.com/archives/darwin-dev/2008/Mar/msg00080.html).
 -   Subversion available (Leopard comes with it, otherwise use the [binaries from fink](http://pdb.finkproject.org/pdb/package.php/svn-client) or compile sources from [the MacPorts project](http://www.macports.org/))
 -   Some coffee
 
