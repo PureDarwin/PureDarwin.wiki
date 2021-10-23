@@ -31,4 +31,4 @@ Hardware:
 
 ## Access
 
-Access to this machine can be granted to longstanding contributors of the PureDrwin project who have a proven track record of useful contributions to the project on GitHub. Do not apply for access before having contributed to the project in a meaningful way on GitHub. Contact voltagex in #puredarwin on irc.freenode.net if you think you qualify.
+Access to this machine can be granted to longstanding contributors of the PureDarwin project who have a proven track record of useful contributions to the project on GitHub. Do not apply for access before having contributed to the project in a meaningful way on GitHub. Contact voltagex in #puredarwin on irc.freenode.net if you think you qualify.
