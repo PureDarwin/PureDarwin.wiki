@@ -82,20 +82,13 @@ Virtual Box 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/Pu
 
 Screenshots of PureDarwin Xmas
 ------------------------------
-<span style="font-weight:normal"><span style="font-family:sans-serif;font-size:13px;line-height:20px">Ubuntu + Virtual Box 4</span></span>
+Ubuntu + Virtual Box 4
 ------------------------------------------------------------------------------------------------------------------------------------------
-<span style="font-weight:normal;font-size:medium"></span>
 ![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/PD_Xmas_2_VBox4_ubuntu_2011Jan14.png)
-
-<span style="font-weight:normal;font-size:medium">
-</span>
 
 Screenshots of PureDarwin nano
 ------------------------------
-<span style="font-size:medium">Ubuntu + VirtualBox4</span>
-<span style="font-size:medium">
-</span>
-<span style="font-size:medium"></span>
+Ubuntu + VirtualBox4
 
 [![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/Nano_VBox_ubuntu_2011Jan_14.png)](virtualbox/Nano_VBox_ubuntu_2011Jan_14.png%3Fattredirects=0)
 
