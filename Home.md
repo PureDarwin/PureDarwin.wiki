@@ -29,7 +29,7 @@ MacPorts is running on PureDarwin 9, potentially giving us thousands of open sou
 
 The screenshot above shows a PureDarwin 9 system created from the scripts in our repository, running on real hardware, using TightVNC and [XFCE](wiki/Xfce) from MacPorts.
 
-This page shows where we currently are (see the [current blockers</span>](wiki/Current_Blockers)).
+This page shows where we currently are (see the [current blockers](wiki/Current_Blockers)).
 
 As of now, you can either build a PureDarwin system yourself based on the information on this site and our and Apple's Open Source and DarwinBuild source code repositories, or download "[PureDarwin Xmas](wiki/Xmas)", a developer preview of the operating system based on Apple's Darwin 9 sources and other Open Source projects.
 
