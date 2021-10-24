@@ -9,7 +9,7 @@ Contents
 2.  [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Nano)
 3.  [PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Xmas)
 4.  [Screenshots of PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-Xmas)
-5.  [Ubuntu + Virtual Box 4](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#ubuntu--virtual-box-4)
+5.  [Ubuntu + VirtualBox 4](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#ubuntu--virtual-box-4)
 6.  [Screenshots of PureDarwin nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-nano)
     1.  [Using boot.efi in VirtualBox](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#using-bootefi-in-virtualbox)
 7.  [Screenshots of VirtualBox 4 settings](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-VirtualBox-4-settings)
@@ -68,7 +68,7 @@ VirtualBox 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/Pur
 - on Linux
     - details of the linux test system:
         - host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
-        - Virtual Box 4.0.0 r69151
+        - VirtualBox 4.0.0 r69151
         - PureDarwin Nano: with PureDarwin.local 9.5.0 Darwin Kernel Version 9.5.0: Sat Dec 6 19:39:54 IST 2008; Voodoo; Release 1.0 :xnu-1228.7.58/BUILD/obj/RELEASE_I386 i386
     - please use following settings in VirtualBox</span>
         - Systems > Motherboard
