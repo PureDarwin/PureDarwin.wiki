@@ -2,84 +2,83 @@ VirtualBox
 ==========
 
 ![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/oraclevirtualbox.png)
-<div class="sites-embed-align-left-wrapping-off">
-<div class="sites-embed-border-off sites-embed" style="width:444px;">
-<div class="sites-embed-content sites-embed-type-toc">
-<div class="goog-toc sites-embed-toc-maxdepth-6">
+
 Contents
 
-1.  [**1** Status](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Status)
-2.  [**2** PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Nano)
-3.  [**3** PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Xmas)
-4.  [**4** Screenshots of PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-Xmas)
-5.  [**5** Ubuntu + Virtual Box 4](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#ubuntu--virtual-box-4)
-6.  [**6** Screenshots of PureDarwin nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-nano)
-    1.  [**6.1** Using boot.efi in VirtualBox](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#using-bootefi-in-virtualbox)
-7.  [**7** Screenshots of VirtualBox 4 settings](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-VirtualBox-4-settings)
-8.  [**8** See also](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#See-also)
+1.  [Status](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Status)
+2.  [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Nano)
+3.  [PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#PureDarwin-Xmas)
+4.  [Screenshots of PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-Xmas)
+5.  [Ubuntu + Virtual Box 4](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#ubuntu--virtual-box-4)
+6.  [Screenshots of PureDarwin nano](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-PureDarwin-nano)
+    1.  [Using boot.efi in VirtualBox](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#using-bootefi-in-virtualbox)
+7.  [Screenshots of VirtualBox 4 settings](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#Screenshots-of-VirtualBox-4-settings)
+8.  [See also](https://github.com/PureDarwin/PureDarwin/wiki/VirtualBox#See-also)
 
 
 Status
 ------
-2011 Jan 14 news: 
-PureDarwin Nano + Xmas run in 
--   VirtualBox 4 on ubuntu
-PureDarwin Nano runs with 
--   VirtualBox 4 on Windows
--   VirtualBox 3.2 on Snow Leopard
-<span style="font-family:sans-serif;line-height:20px">older news:</span>
-<span style="font-family:sans-serif;line-height:20px"><span style="font-family:Arial,Verdana,sans-serif;line-height:normal"></span></span>
-PureDarwin Nano runs in VirtualBox 3 
--   on Mac OS X
-<!-- -->
--   on Windows XP 32 bits
-<span style="font-family:sans-serif;line-height:20px"><span style="font-family:Arial,Verdana,sans-serif;line-height:normal"></span></span>
+2011 Jan 14 news:
+
+- PureDarwin Nano + Xmas run in 
+    - VirtualBox 4 on ubuntu
+
+- PureDarwin Nano runs with 
+    - VirtualBox 4 on Windows
+    - VirtualBox 3.2 on Snow Leopard
+
+older news:
+
+- PureDarwin Nano runs in VirtualBox 3
+    - on Mac OS X
+    - on Windows XP 32 bits
 
 PureDarwin Nano
 ---------------
-<span style="font-family:sans-serif;line-height:20px">Virtual Box 4 is able to run [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/PureDarwin-Nano)</span>
-on Linux
-details of the linux test system:
--   host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
--   <span style="line-height:19px">Virtual Box 4.0.0 r69151</span>
--   <span style="line-height:19px">PureDarwin Nano: with PureDarwin.local 9.5.0 Darwin Kernel Version 9.5.0: Sat Dec 6 19:39:54 IST 2008; Voodoo; Release 1.0 :xnu-1228.7.58/BUILD/obj/RELEASE_I386 i386</span>
-<span style="line-height:19px">please use following settings in VirtualBox</span>
-<span style="line-height:19px">Systems &gt; </span><span style="font-family:sans-serif;line-height:19px">Motherboard</span>
--   <span style="font-family:sans-serif;line-height:19px">Chipset ICH9</span>
--   <span style="font-family:sans-serif;line-height:19px">enable IO APIC</span>
--   <span style="line-height:19px">enable EFI</span>
-<span style="line-height:19px">Systems &gt; Processor: enable PAE/NX</span>
-<span style="line-height:19px">Systems &gt; Acceleration</span>
--   <span style="line-height:19px">enable VT-x/AMD-V</span>
--   <span style="line-height:19px">enable nested paging</span>
-<span style="line-height:19px">on Windows</span>
--   <span style="line-height:19px"> VirtualBox 4.0.0 under Windows 7 x86-64, when using the "Red Hat Linux", VT-X, Nested paging and IO APIC</span>
+Virtual Box 4 is able to run [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/PureDarwin-Nano)
 
-<span style="font-family:sans-serif;line-height:20px">Virtual Box 3 </span>
-MacOS
--   VirtualBox 3.0.2 on Mac OS X
--   VirtualBox 3.2.12 r68302 on Snow Leopard 10.6.6, x86_64 kernel
-Windows
--   VirtualBox 3.0.6 on Windows XP 32 bits
+- on Linux
+    - details of the linux test system:
+        - host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
+        - Virtual Box 4.0.0 r69151
+        - PureDarwin Nano: with PureDarwin.local 9.5.0 Darwin Kernel Version 9.5.0: Sat Dec 6 19:39:54 IST 2008; Voodoo; Release 1.0 :xnu-1228.7.58/BUILD/obj/RELEASE_I386 i386
+    - please use following settings in VirtualBox
+        - Systems > Motherboard
+            - Chipset ICH9
+            - enable IO APIC
+            - enable EFI
+        - Systems > Processor: enable PAE/NX
+        - Systems > Acceleration
+            - enable VT-x/AMD-V
+            - enable nested paging
+- on Windows
+    - VirtualBox 4.0.0 under Windows 7 x86-64, when using the "Red Hat Linux", VT-X, Nested paging and IO APIC
+
+Virtual Box 3
+- MacOS
+    - VirtualBox 3.0.2 on Mac OS X
+    - VirtualBox 3.2.12 r68302 on Snow Leopard 10.6.6, x86_64 kernel
+- Windows
+    - VirtualBox 3.0.6 on Windows XP 32 bits
 
 PureDarwin Xmas
 ---------------
 
-<span style="font-family:sans-serif;line-height:20px">Virtual Box 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/Xmas)</span>
-on Linux
-details of the linux test system:
--   host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
--   <span style="line-height:19px">Virtual Box 4.0.0 r69151</span>
--   <span style="line-height:19px">PureDarwin Nano: with PureDarwin.local 9.5.0 Darwin Kernel Version 9.5.0: Sat Dec 6 19:39:54 IST 2008; Voodoo; Release 1.0 :xnu-1228.7.58/BUILD/obj/RELEASE_I386 i386</span>
-<span style="line-height:19px">please use following settings in VirtualBox</span>
-<span style="line-height:19px">Systems &gt; </span><span style="font-family:sans-serif;line-height:19px">Motherboard</span>
--   <span style="font-family:sans-serif;line-height:19px">Chipset ICH9</span>
--   <span style="font-family:sans-serif;line-height:19px">enable IO APIC</span>
-<span style="line-height:19px">Systems &gt; Processor: enable PAE/NX</span>
-<span style="line-height:19px">Systems &gt; Acceleration</span>
--   <span style="line-height:19px">enable VT-x/AMD-V</span>
--   <span style="line-height:19px">enable nested paging</span>
-<span style="line-height:19px">add PureDarwin Nano as CDrom + select after F8 the Xmas HD and start with Graphics mode = 1024x768x16</span>
+Virtual Box 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/Xmas)
+- on Linux
+    - details of the linux test system:
+        - host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
+        - Virtual Box 4.0.0 r69151
+        - PureDarwin Nano: with PureDarwin.local 9.5.0 Darwin Kernel Version 9.5.0: Sat Dec 6 19:39:54 IST 2008; Voodoo; Release 1.0 :xnu-1228.7.58/BUILD/obj/RELEASE_I386 i386
+    - please use following settings in VirtualBox</span>
+        - Systems > Motherboard
+            - Chipset ICH9
+            - enable IO APIC
+        - Systems > Processor: enable PAE/NX
+        - Systems > Acceleration
+            - enable VT-x/AMD-V
+            - enable nested paging
+    - add PureDarwin Nano as CDrom + select after F8 the Xmas HD and start with Graphics mode = 1024x768x16
 
 Screenshots of PureDarwin Xmas
 ------------------------------
