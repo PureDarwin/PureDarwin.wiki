@@ -35,12 +35,12 @@ older news:
 
 PureDarwin Nano
 ---------------
-Virtual Box 4 is able to run [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/PureDarwin-Nano)
+VirtualBox 4 is able to run [PureDarwin Nano](https://github.com/PureDarwin/PureDarwin/wiki/PureDarwin-Nano)
 
 - on Linux
     - details of the linux test system:
         - host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
-        - Virtual Box 4.0.0 r69151
+        - VirtualBox 4.0.0 r69151
         - PureDarwin Nano: with PureDarwin.local 9.5.0 Darwin Kernel Version 9.5.0: Sat Dec 6 19:39:54 IST 2008; Voodoo; Release 1.0 :xnu-1228.7.58/BUILD/obj/RELEASE_I386 i386
     - please use following settings in VirtualBox
         - Systems > Motherboard
@@ -54,7 +54,7 @@ Virtual Box 4 is able to run [PureDarwin Nano](https://github.com/PureDarwin/Pur
 - on Windows
     - VirtualBox 4.0.0 under Windows 7 x86-64, when using the "Red Hat Linux", VT-X, Nested paging and IO APIC
 
-Virtual Box 3
+VirtualBox 3
 - MacOS
     - VirtualBox 3.0.2 on Mac OS X
     - VirtualBox 3.2.12 r68302 on Snow Leopard 10.6.6, x86_64 kernel
@@ -64,7 +64,7 @@ Virtual Box 3
 PureDarwin Xmas
 ---------------
 
-Virtual Box 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/Xmas)
+VirtualBox 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/PureDarwin/wiki/Xmas)
 - on Linux
     - details of the linux test system:
         - host: ubuntu 10.10 2.6.35-24-generic #42-Ubuntu SMP Thu Dec 2 02:41:37 UTC 2010 x86_64 GNU/Linux
@@ -82,13 +82,13 @@ Virtual Box 4 is able to run [PureDarwin Xmas](https://github.com/PureDarwin/Pu
 
 Screenshots of PureDarwin Xmas
 ------------------------------
-Ubuntu + Virtual Box 4
-------------------------------------------------------------------------------------------------------------------------------------------
+Ubuntu + VirtualBox 4
+
 ![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/PD_Xmas_2_VBox4_ubuntu_2011Jan14.png)
 
 Screenshots of PureDarwin nano
 ------------------------------
-Ubuntu + VirtualBox4
+Ubuntu + VirtualBox 4
 
 [![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/Nano_VBox_ubuntu_2011Jan_14.png)](virtualbox/Nano_VBox_ubuntu_2011Jan_14.png%3Fattredirects=0)
 
@@ -104,12 +104,12 @@ The code responsible for loading boot.efi can be seen [here](http://www.virtualb
 Screenshots of VirtualBox 4 settings
 ------------------------------------
 
-PureDarwin: Ubuntu + VirtualBox4
+PureDarwin: Ubuntu + VirtualBox 4
 
 ![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/VBox4_ubuntu_2011Jan14_v2.png)
 
 
-PureDarwin: Windows + VirtualBox4
+PureDarwin: Windows + VirtualBox 4
 
 [![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/VBox4_windows_2011Jan14.png)](virtualbox/VBox4_windows_2011Jan14.png%3Fattredirects=0)
 
