@@ -9,12 +9,12 @@ Surprisedly, now \`halt' and \`shutdown' **work perfectly** (note: it has yet b
 
 [![](../_/rsrc/1225463972197/developers/halt/halt%20in%20puredarwin.png)](halt/halt%20in%20puredarwin.png%3Fattredirects=0)
 
-In case, `halt' fails, this is what could happening:
+In case, \`halt' fails, this is what could happening:
 
 
-<span style="font-family:courier new"><span style="font-size:12px">WARNING: couldn't lock kext manager for reboot: %s</span></span>
+`WARNING: couldn't lock kext manager for reboot: %s`
 
-<span style="font-family:courier new;font-size:12px">couldn't lock for reboot</span>
+`couldn't lock for reboot`
 
 
 At this time, `shutdown -s now' is failing because of <span style="font-style:italic">sleep</span>:
