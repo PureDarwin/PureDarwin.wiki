@@ -2,9 +2,9 @@ Halting the system
 ==================
 The command `halt' is used to shut down the system.
 
-<span style="font-style:italic">kext_tools</span> needs to be installed for `halt' to work properly, because `halt' calls <span style="font-style:italic">com.apple.KernelExtensionServer</span> and locks `kextd'.
+*kext_tools* needs to be installed for \`halt' to work properly, because \`halt' calls *com.apple.KernelExtensionServer* and locks \`kextd'.
 So (at the time of 9F33), we patched the kext_tools project for purity purpose, in order to avoid missing symbols expected elsewhere.
-Surprisedly, now `halt' and `shutdown' <span style="font-weight:bold">work perfectly</span> (<span style="text-decoration:underline">note:</span> it has yet been tested with CF-lite though, and `kextcache' depends on):
+Surprisedly, now \`halt' and \`shutdown' **work perfectly** (note: it has yet been tested with CF-lite though, and \`kextcache' depends on):
 
 
 [![](../_/rsrc/1225463972197/developers/halt/halt%20in%20puredarwin.png)](halt/halt%20in%20puredarwin.png%3Fattredirects=0)
