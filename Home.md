@@ -12,7 +12,7 @@ Documentation and quick hints
 -----------------------------
 Please see the right-hand side navigation bar (under "**Pages**") for wiki documentation. Note that due to the migration of this content from Google Pages to this GitHub Wiki some links might be broken. In this case you should be able to find the correct page in the right-hand side navigation. It would be very kind if you could fix the wiki in this case.
 
-See the [Changelog](../_history) for recent updates of this Wiki.
+See the [Changelog](_history) for recent updates of this Wiki.
 
 *NEW!* Getting the code
 -------------------------
@@ -27,17 +27,17 @@ MacPorts is running on PureDarwin 9, potentially giving us thousands of open sou
 
 ![](https://raw.github.com/wiki/PureDarwin/PureDarwin/images/macports_on_pd.jpg)
 
-The screenshot above shows a PureDarwin 9 system created from the scripts in our repository, running on real hardware, using TightVNC and [XFCE](../Xfce) from MacPorts.
+The screenshot above shows a PureDarwin 9 system created from the scripts in our repository, running on real hardware, using TightVNC and [XFCE](Xfce) from MacPorts.
 
-This page shows where we currently are (see the [current blockers](../2.-Current-Blockers)).
+This page shows where we currently are (see the [current blockers](2.-Current-Blockers)).
 
-As of now, you can either build a PureDarwin system yourself based on the information on this site and our and Apple's Open Source and DarwinBuild source code repositories, or download "[PureDarwin Xmas](../Xmas)", a developer preview of the operating system based on Apple's Darwin 9 sources and other Open Source projects.
+As of now, you can either build a PureDarwin system yourself based on the information on this site and our and Apple's Open Source and DarwinBuild source code repositories, or download "[PureDarwin Xmas](Xmas)", a developer preview of the operating system based on Apple's Darwin 9 sources and other Open Source projects.
 
 At the same time, the PureDarwin project would like to invite the community to discuss, participate and contribute.
 
-The developer preview is available for download as a pre-configured virtual machine for [VMware](../VMware) Fusion 2.0 on Macintosh, and the code used to generate it is available in a Subversion/Mercurial repository form.
+The developer preview is available for download as a pre-configured virtual machine for [VMware](VMware) Fusion 2.0 on Macintosh, and the code used to generate it is available in a Subversion/Mercurial repository form.
 
-A minimal PureDarwin system known as "[PureDarwin Nano](../PureDarwin-Nano)" is also available, where only one process is running (a shell).
+A minimal PureDarwin system known as "[PureDarwin Nano](PureDarwin-Nano)" is also available, where only one process is running (a shell).
 
 Credits
 -------
