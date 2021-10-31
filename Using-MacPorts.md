@@ -6,22 +6,22 @@ Using MacPorts
 This page describes how to use MacPorts to create binary packages that can be deployed to PureDarwin. We now have [MacPorts running on PureDarwin](macports/macportsonpuredarwin.html) itself. Deploying MacPorts on a PureDarwin system and building binaries there is preferable, since you will save a lot of hassle.
 
 Contents
-1.  [**1** Prerequisites](macports.1.html#TOC-Prerequisites)
-2.  [**2** Installation](macports.1.html#TOC-Installation)
-3.  [**3** Configuration](macports.1.html#TOC-Configuration)
-4.  [**4** Use](macports.1.html#TOC-Use)
-    1.  [**4.1** Searching for a port](macports.1.html#TOC-Searching-for-a-port)
-    2.  [**4.2** Getting information about a port found](macports.1.html#TOC-Getting-information-about-a-port-found)
-    3.  [**4.3** Building a port](macports.1.html#TOC-Building-a-port)
-    4.  [**4.4** +puredarwin variant](macports.1.html#TOC-puredarwin-variant)
-    5.  [**4.5** Purity checking](macports.1.html#TOC-Purity-checking)
-    6.  [**4.6** Updating MacPorts](macports.1.html#TOC-Updating-MacPorts)
-    7.  [**4.7** Upgrading deprecated port(s)](macports.1.html#TOC-Upgrading-deprecated-port-s-)
-    8.  [**4.8** Cleaning MacPorts](macports.1.html#TOC-Cleaning-MacPorts)
-    9.  [**4.9** Removing inactive port(s)](macports.1.html#TOC-Removing-inactive-port-s-)
-5.  [**5** Troubleshooting](macports.1.html#TOC-Troubleshooting)
-6.  [**6** Credits](macports.1.html#TOC-Credits)
-7.  [**7** Resources](macports.1.html#TOC-Resources)
+1.  [Prerequisites](macports.1.html#TOC-Prerequisites)
+2.  [Installation](macports.1.html#TOC-Installation)
+3.  [Configuration](macports.1.html#TOC-Configuration)
+4.  [Use](macports.1.html#TOC-Use)
+    1.  [Searching for a port](macports.1.html#TOC-Searching-for-a-port)
+    2.  [Getting information about a port found](macports.1.html#TOC-Getting-information-about-a-port-found)
+    3.  [Building a port](macports.1.html#TOC-Building-a-port)
+    4.  [+puredarwin variant](macports.1.html#TOC-puredarwin-variant)
+    5.  [Purity checking](macports.1.html#TOC-Purity-checking)
+    6.  [Updating MacPorts](macports.1.html#TOC-Updating-MacPorts)
+    7.  [Upgrading deprecated port(s)](macports.1.html#TOC-Upgrading-deprecated-port-s-)
+    8.  [Cleaning MacPorts](macports.1.html#TOC-Cleaning-MacPorts)
+    9.  [Removing inactive port(s)](macports.1.html#TOC-Removing-inactive-port-s-)
+5.  [Troubleshooting](macports.1.html#TOC-Troubleshooting)
+6.  [Credits](macports.1.html#TOC-Credits)
+7.  [Resources](macports.1.html#TOC-Resources)
 
 
 ### Prerequisites
@@ -94,6 +94,7 @@ This should download, compile, and after a while return
 
 
 The resulting package should be located at */opt/local/var/macports/packages/darwin/i386/XFree86-4.7.0_0+macosx+puredarwin.i386.tbz2* and should be ready for deployment to a PureDarwin system.
+
 #### +puredarwin variant
 MacPorts includes various build targets or "variants". Here is a quick, approximate overview:
 
@@ -164,6 +165,7 @@ Error: Unable to execute port: invalid command name "univers...
 
 ### Credits
 Thanks afb for lots of help with MacPorts and for the portmain.tcl patch below.
+
 ### Resources
 [MacPorts.org](http://www.macports.org/)
 [man port](macports/port.html)
