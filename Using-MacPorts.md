@@ -6,23 +6,25 @@ Using MacPorts
 This page describes how to use MacPorts to create binary packages that can be deployed to PureDarwin. We now have [MacPorts running on PureDarwin](macports/macportsonpuredarwin.html) itself. Deploying MacPorts on a PureDarwin system and building binaries there is preferable, since you will save a lot of hassle.
 
 Contents
-1.  [Prerequisites](macports.1.html#TOC-Prerequisites)
-2.  [Installation](macports.1.html#TOC-Installation)
-3.  [Configuration](macports.1.html#TOC-Configuration)
-4.  [Use](macports.1.html#TOC-Use)
-    1.  [Searching for a port](macports.1.html#TOC-Searching-for-a-port)
-    2.  [Getting information about a port found](macports.1.html#TOC-Getting-information-about-a-port-found)
-    3.  [Building a port](macports.1.html#TOC-Building-a-port)
-    4.  [+puredarwin variant](macports.1.html#TOC-puredarwin-variant)
-    5.  [Purity checking](macports.1.html#TOC-Purity-checking)
-    6.  [Updating MacPorts](macports.1.html#TOC-Updating-MacPorts)
-    7.  [Upgrading deprecated port(s)](macports.1.html#TOC-Upgrading-deprecated-port-s-)
-    8.  [Cleaning MacPorts](macports.1.html#TOC-Cleaning-MacPorts)
-    9.  [Removing inactive port(s)](macports.1.html#TOC-Removing-inactive-port-s-)
-5.  [Troubleshooting](macports.1.html#TOC-Troubleshooting)
-6.  [Credits](macports.1.html#TOC-Credits)
-7.  [Resources](macports.1.html#TOC-Resources)
+- [Using MacPorts](#using-macports)
+    + [Prerequisites](#prerequisites)
+    + [Installation](#installation)
+    + [Configuration](#configuration)
+    + [Use](#use)
+      - [Searching for a port](#searching-for-a-port)
+      - [Getting information about a port found](#getting-information-about-a-port-found)
+      - [Building a port](#building-a-port)
+      - [+puredarwin variant](#-puredarwin-variant)
+      - [Purity checking](#purity-checking)
+      - [Updating MacPorts](#updating-macports)
+      - [Upgrading deprecated port(s)](#upgrading-deprecated-port-s-)
+      - [Cleaning MacPorts](#cleaning-macports)
+      - [Removing inactive port(s)](#removing-inactive-port-s-)
+    + [Troubleshooting](#troubleshooting)
+    + [Credits](#credits)
+    + [Resources](#resources)
 
+<!-- Table of contents generated with https://ecotrust-canada.github.io/markdown-toc/ -->
 
 ### Prerequisites
 For MacPorts, you need
