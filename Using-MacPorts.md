@@ -5,7 +5,7 @@ Using MacPorts
 [MacPorts](http://www.macports.org/), formerly known as DarwinPorts, is a variant of the BSD ports system for Darwin and Mac OS X.
 This page describes how to use MacPorts to create binary packages that can be deployed to PureDarwin. We now have [MacPorts running on PureDarwin](macports/macportsonpuredarwin.html) itself. Deploying MacPorts on a PureDarwin system and building binaries there is preferable, since you will save a lot of hassle.
 
-Contents
+### Contents
 - [Using MacPorts](#using-macports)
     + [Prerequisites](#prerequisites)
     + [Installation](#installation)
