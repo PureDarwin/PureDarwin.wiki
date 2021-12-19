@@ -1,6 +1,6 @@
 ### PureDarwin 10.x
 
-<a href="https://linkify.me/Ts5y2cw"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/Ts5y2cw">PureDarwin for Windows</a>
+<a href="https://linkify.me/7mncxj0"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/7mncxj0">PureDarwin for Windows</a>
 
 <a href="https://mixxx.org/download/#stable"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mixxx.org/download/#stable">PureDarwin for Mac</a>
 
