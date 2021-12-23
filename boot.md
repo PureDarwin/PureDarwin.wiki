@@ -22,7 +22,7 @@ To use boot, you need:
 
 -   A MBR-formatted HFS+ volume containing a Darwin system
 -   startupfiletool ([source](https://opensource.apple.com/source/DarwinTools/DarwinTools-1/))
--   boot-132 ([patched](http://tgwbd.org/darwin/boot.html) to include the EFI tables the Darwin system expects to be present)
+-   boot-132 ([patched (archive)](https://web.archive.org/web/20210712075811/http://tgwbd.org/darwin/boot.html) to include the EFI tables the Darwin system expects to be present)
 
 ### Installation
 
