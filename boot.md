@@ -5,7 +5,7 @@ The boot project contains the bootloader that is used to boot the system on gene
 ### What is boot
 boot is a series of files that collectively act as bootloader for BIOS-based hardware.
 
--   **boot** (sometimes referred to as "boot2") [HFS+ startup file](http://developer.apple.com/technotes/tn/tn1150.html#StartupFile), lives in the HFS+ file system structure (not a regular file). (Could also be used as a regular file; using a special version of boot1h that would no longer need it to be HFS+ the startup file.)
+-   **boot** (sometimes referred to as "boot2") [HFS+ startup file](https://developer.apple.com/library/archive/technotes/tn/tn1150.html#StartupFile), lives in the HFS+ file system structure (not a regular file). (Could also be used as a regular file; using a special version of boot1h that would no longer need it to be HFS+ the startup file.)
 -   **[Master Boot Record](http://en.wikipedia.org/wiki/Master_boot_record)** (MBR), lives in the first 440 bytes of the disk (not identical to the MBR from other OSes)
 -   **boot1h** stage 1 booter (bootsector) for HFS+ partitions, lives in the first 512 bytes of the partition
 -   **boot1u** (not used by PureDarwin)
@@ -21,7 +21,7 @@ Another alternative to the above two bootloaders, is the new XNU loading support
 To use boot, you need:
 
 -   A MBR-formatted HFS+ volume containing a Darwin system
--   startupfiletool ([source](http://www.opensource.apple.com/darwinsource/projects/other/DarwinTools-1/))
+-   startupfiletool ([source](https://opensource.apple.com/source/DarwinTools/DarwinTools-1/))
 -   boot-132 ([patched](http://tgwbd.org/darwin/boot.html) to include the EFI tables the Darwin system expects to be present)
 
 ### Installation
@@ -30,7 +30,7 @@ The disk needs to contain a HFS+ volume, and it must not be mounted.
 
 ```
 launchctl unload /System/Library/LaunchDaemons/com.apple.diskarbitrationd.plist
-[startupfiletool](../../downloads.html) ${RDEVICE}s1 boot
+[startupfiletool](#requirements) ${RDEVICE}s1 boot
 sleep 3
 dd if=boot1h of=${RDEVICE}s1 bs=512 count=1
 sleep 3
