@@ -30,7 +30,7 @@ The disk needs to contain a HFS+ volume, and it must not be mounted.
 
 ```
 launchctl unload /System/Library/LaunchDaemons/com.apple.diskarbitrationd.plist
-[startupfiletool](#requirements) ${RDEVICE}s1 boot
+startupfiletool ${RDEVICE}s1 boot
 sleep 3
 dd if=boot1h of=${RDEVICE}s1 bs=512 count=1
 sleep 3
