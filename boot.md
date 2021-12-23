@@ -14,7 +14,7 @@ boot is a series of files that collectively act as bootloader for BIOS-based har
 -   **chain0** (tbd; probably not used by PureDarwin)
 
 Since Intel-based Macintosh computers use EFI instead of BIOS, they need to use a different bootloader, [efiboot](https://github.com/PureDarwin/PureDarwin/wiki/efiboot).
-Another alternative to the above two bootloaders, is the new XNU loading support in grub2 (currently known as just [grub](http://www.gnu.org/software/grub/)), which works on both platforms (EFI and BIOS based) . For more information, check out (this)[https://web.archive.org/web/20100316172850/http://grub.enbug.org/XNUSupport] page (archived since XNU support has not been mentioned in newer versions of grub docs).
+Another alternative to the above two bootloaders, is the new XNU loading support in grub2 (currently known as just [grub](http://www.gnu.org/software/grub/)), which works on both platforms (EFI and BIOS based) . For more information, check out [this](https://web.archive.org/web/20100316172850/http://grub.enbug.org/XNUSupport) page (archived since XNU support has not been mentioned in newer versions of grub docs).
 
 ### Requirements
 
