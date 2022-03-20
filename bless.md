@@ -48,7 +48,7 @@ The usage of the bless command varies depending on which "world" you are targeti
 
 ### bless alternatives
 
-A method to make a disk bootable on BIOS and EFI machines without using the bless command is described on the [boot](boot.html) page.
+A method to make a disk bootable on BIOS and EFI machines without using the bless command is described on the [boot](https://github.com/PureDarwin/PureDarwin/wiki/boot) page.
 
 ### References
 
