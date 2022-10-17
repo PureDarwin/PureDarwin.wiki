@@ -43,7 +43,7 @@ Credits
 -------
 
 We would like to thank
--   Apple, Inc. for releasing Darwin as Open Source 
+-   [Apple](https://github.com/apple), Inc. for releasing Darwin as Open Source 
 -   kvv and _wms for their continuing help
 -   Adam Baxter for finding a Gold Sponsor to provide a hosted Mac mini from [MacStadium](http://www.macstadium.com)
 -   David Elliott for his work on boot-132
